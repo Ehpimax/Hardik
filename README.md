@@ -49,7 +49,7 @@ I actively contribute to **DevOps, Cloud, and Automation** projects.
 💡 **Looking for:** Open Source Collaborations, Networking, and Knowledge Sharing  
 
 📩 **Reach out to me:**  
-- 🔗 **LinkedIn:** (https://www.linkedin.com/in/bharath-kumar-reddy2103/)  
+- 🔗 **LinkedIn:** (https://www.linkedin.com/in/hardik-p-a00b94226/)
 - 💻 **GitHub:** (https://github.com/Ehpimax)    
 
 🚀 **Follow me on GitHub** and let's innovate together 🎯
