@@ -1,6 +1,6 @@
 ![MasterHead](https://cdn.dribbble.com/userupload/7725814/file/original-ad34e5a3d587a8a90b6586de67710225.gif)
 
-# 👋 Hi, I'm Bharath Kumar Reddy | **Senior DevOps & DataOps Engineer**  
+# 👋 Hi, I'm Hardik | **Senior DevOps & DataOps Engineer**  
 <img align="right" alt="Scripting" width="400" src="https://cdn.dribbble.com/userupload/7725640/file/original-a2b82ab8779ece4c49df3672f7753ccb.gif">
 
 🚀 **Bridging DevOps & DataOps with Cloud, Automation & Observability**  
@@ -50,7 +50,7 @@ I actively contribute to **DevOps, Cloud, and Automation** projects.
 
 📩 **Reach out to me:**  
 - 🔗 **LinkedIn:** (https://www.linkedin.com/in/bharath-kumar-reddy2103/)  
-- 💻 **GitHub:** (https://github.com/BharathKumarReddy2103)    
+- 💻 **GitHub:** (https://github.com/Ehpimax)    
 
 🚀 **Follow me on GitHub** and let's innovate together 🎯
 
